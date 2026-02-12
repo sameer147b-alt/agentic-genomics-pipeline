@@ -1,0 +1,24 @@
+# Auto-generated data files
+multi_gene_variants.json
+brca1_variants.json
+orchestrated_data.json
+all_found_variants.csv
+seen_variants.json
+CLINICAL_REPORT.md
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary debug scripts
+inspect_structure.py
+check_keys.py
